@@ -4,7 +4,7 @@
 
 
 function cmdcheck() {
-  return "Fix this!";
+  return "OK!";
 }
 
 module.exports = cmdcheck;
