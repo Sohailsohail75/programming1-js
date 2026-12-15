@@ -19,6 +19,9 @@ let result = getLargest("10", "20");
 //result = "20 is the largest"
 ```
 
+let result = getLargest("10", "20");
+console.log(result);
+
 Example 2:
 
 ```js
