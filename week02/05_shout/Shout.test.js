@@ -1,4 +1,4 @@
-
+const shout = require('./Shout.js');
 
 test('shout - 1', function() {
 

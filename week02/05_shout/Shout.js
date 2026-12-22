@@ -2,7 +2,8 @@
 
 
 function shout(line) {
-  
+    return line.toUpperCase();
+
 }
 
 
