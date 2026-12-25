@@ -3,10 +3,7 @@
 
 function sumOfFour(a, b, c, d) {
 
-  // TODO: Your implementation here
-
-  return 0;
+ return a + b + c + d
 }
-
 
 module.exports = sumOfFour;
