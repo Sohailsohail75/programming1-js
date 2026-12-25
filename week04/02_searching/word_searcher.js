@@ -3,7 +3,12 @@
 
 function findWord(words, word) {
 
-  return null;
+  for (let i = 0; i < words.length; i++){
+    if (words[i] === word) {
+      return words[i]
+    }
+  }
+      return null;
 }
 
 module.exports = findWord;
