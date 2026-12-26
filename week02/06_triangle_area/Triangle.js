@@ -1,5 +1,3 @@
-
-
 function triangleArea(base, height) {
   let area = (base * height) / 2;
   let rounded = area.toFixed(2);
